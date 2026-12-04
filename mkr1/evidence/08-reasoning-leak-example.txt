@@ -1,0 +1,29 @@
+, etc.)?
+In Transkribus or handwritten transcription tasks:
+"Transcribe this handwritten [document] verbatim."
+Usually, if a form is filled out, do you transcribe only the handwritten additions, or the whole page including printed text?
+Wait, let's look at both:
+If someone transcribes the whole page:
+5
+ЧИСЛО грудня МІСЯЦЬ 200 17 РІК
+ПН ВТ СР ЧТ ПТ СБ НД
+8.00 Прокинувся...
+That would include form template noise like "ЧИСЛО", "МІСЯЦЬ", "РІК", "ПН ВТ СР ЧТ ПТ СБ НД". That is obviously NOT what someone who wrote this diary entry wrote!
+Wait, but what if the reference text has:
+5 грудня 2017
+or
+5 грудня 17
+or
+5
+грудня 17
+
+Wait, let's look at the header:
+Is "5" on its own line?
+"5" is inside the box on the top left.
+"грудня" is to the right of the box.
+"17" is to the right of "грудня", next to "200".
+If line breaks are kept:
+Is the header one line?
+"5 грудня 17" or "5 грудня 2017"?
+Wait, look at "200 17":
+"2

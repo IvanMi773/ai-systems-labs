@@ -1,0 +1,26 @@
+22 листопад 26
+Lab 3. Transformers
+Transformer is the same neural network
+built in lab 2, but with self-attention
+layer, specializing in token sequences
+Tokenization -> text is split into integer ids
+frequent words stay whole, rare ones - split
+BPE - byte pair encoding, used in tokenizers
+Before transformers we had recurrent neural
+networks. They process text one word at a time
+which is slow, and they carry memory going
+forward, so by the time it reaches the end of
+the sentence, the signal from the beginning
+has faded.
+Transformer looks at all words at once and lets
+each word directly "look at" every other word
+
+How model runs:
+- Tokenization
+• tokenizer is a separate tool, not part of the
+model
+• vocabulary size is the trade off. (?!)
+
+• special tokens: <unk> ("unknown"), <eos>
+("end of text")
+3
